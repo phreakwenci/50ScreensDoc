@@ -72,13 +72,16 @@ just project-specific starting points that fall out of the eligibility profile a
   "not yet screened" — a draft was circulated Aug 30; see the live pipeline above.)*
 - **Cultural-preservation / humanities:** state humanities councils (Maryland, California,
   Georgia, Michigan), NEA, American Archive / historic-preservation grants.
-- **Identity-aligned — updated for the Aug 29 scope expansion:** Black Public Media
-  (PitchBLACK, up to $150K — see `discovery-sources.md`, this is now a priority screen, not
-  a "someday" item) and the National Black Programming Consortium, given the new Atlanta/
-  Black-owned-theaters focus. Also Native/Indigenous funds (e.g. Vision Maker Media — verify
-  eligibility for the project vs. the individual) and Latino/a media funds for Sophia-led
-  angles — **cross-check eligibility carefully** given the Chicken & Egg / Firelight lesson
-  above (gender/race eligibility rules vary by program).
+- **Identity-aligned — updated for the Aug 29 scope expansion:** Black Public Media (BPM,
+  formerly the National Black Programming Consortium — same org, not two separate ones;
+  see `discovery-sources.md`), given the new Atlanta/Black-owned-theaters focus. **Screened
+  2026-12-24 — Missed, not a live lead right now:** the Open Call's Oct 1, 2026 deadline
+  had already passed, and whether the filmmaker/producer-director must identify as Black
+  (not just the subject matter) is still unconfirmed. Re-screen when BPM's next cycle opens.
+  Also Native/Indigenous funds (e.g. Vision Maker Media — verify eligibility for the project
+  vs. the individual) and Latino/a media funds for Sophia-led angles — **cross-check
+  eligibility carefully** given the Chicken & Egg / Firelight lesson above (gender/race
+  eligibility rules vary by program).
 - **Regional / state film offices & arts councils:** CA (WEHO, city/county arts), Maryland
   (MD Film Office, Maryland State Arts Council), **Georgia (see Film Impact Georgia in
   `discovery-sources.md` — directly relevant to the Atlanta focus)**, Michigan.
