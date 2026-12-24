@@ -18,14 +18,27 @@ goals, hook, perks, and roles.
   structure; JD + Sophia on strategy. Social-media lead candidate: **Dan Franco** (MD, does
   state marketing full-time — gauge interest/rate).
 
-### Perks / tiers (direction so far — needs full descriptions written)
-- **Postcards** preferred over pins (brand efficiency).
-- **Blu-ray copies** included as a tier.
-- At least **one visual per tier**.
-- ❌ **No producer / executive-producer screen credits as perks** — Producers Guild rules.
-  (Sponsorship tiers in the grant skill *do* offer credits; those are paid sponsors, a
-  different track. Keep them separate.)
-- TODO: draft full tiered perk descriptions with a visual per level.
+### Perks / tiers (drafted 2026-12-24 — present to the team, don't publish without confirmation)
+❌ **No producer / executive-producer screen credits as perks** — Producers Guild rules.
+(Sponsorship tiers in the grant skill *do* offer credits; those are paid sponsors, a
+different track. Keep them separate. The "Marquee Names" tier below is a **backer
+thank-you list**, not a Produced By credit — keep that distinction explicit in the copy.)
+
+| Tier | Price | What they get | Visual |
+|---|---|---|---|
+| **Keep the Lights On** | $5 | Public shoutout on the campaign's backer wall + a digital marquee wallpaper (phone/desktop) reading "Save the Marquee — [Backer's name]'s theater is ___" (they fill in the blank). | The wallpaper graphic itself. |
+| **Postcard from the Road** | $15 | One physical postcard, reproducing an actual marquee/exterior shot from a theater in the film — backer picks which region (East/West/South/North) if known at fulfillment time. | Mockup of the postcard. |
+| **The Full Circuit** | $35 | A set of 5 postcards, one from each anchor-region theater, plus early digital access to the 5–10 min proof-of-concept short once it exists. | Postcard set laid out like a filmstrip. |
+| **Digital Premiere** | $60 | DRM-free digital download of the finished film, ahead of wide release, plus the postcard set above. | Digital download screen mockup. |
+| **Blu-ray on the Marquee** | $100 | Physical Blu-ray of the finished film (packaging art TBD with the theater-marquee motif), the postcard set, and digital download. | Blu-ray case mockup. |
+| **Theater Seat** | $250 | Everything above, plus a small keepsake set (reproduction ticket stubs from the film's theaters) and a seat in a small-group virtual Q&A with Jan-David after the film locks picture. | Ticket-stub set + Q&A graphic. |
+| **Marquee Names** | $500+ | Everything above, plus the backer's name (or a small business/theater they choose to honor) in the film's **backer thank-you list** — not a Produced By credit — and, where a Nouveau Roadshow theatrical screening happens near them, an invite to that premiere. | The thank-you-list treatment as it'll appear on screen. |
+
+Fulfillment-cost note: postcards and the ticket-stub keepsake are the cheapest physical
+perks (brand-efficient per the direction above); Blu-ray discs and shipping are the
+real cost driver from $100 up — cost those into the $10K goal before publishing, and
+confirm the proof-of-concept short will actually exist in time for the $35+ tiers to
+deliver on it.
 
 ## WeFunder (later)
 - Investment crowdfunding for a larger raise (~$40K referenced in the funding plan) once
