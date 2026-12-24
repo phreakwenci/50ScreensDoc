@@ -23,6 +23,12 @@ Status legend: **Confirmed** · **Active** (in conversation) · **To contact** �
 - **Frederick-area cinema** (MD). *Responded to outreach.* Also: Warehouse Cinemas
   (Rich Daughtridge, via ICA) — management reviewing; met reps at Silver Vox Film Festival.
 - **Senator Theatre** (Baltimore) — additional MD candidate, active target.
+- **Horizon Cinemas — Marley Station** (Marley Station Mall, MD). *Active — shoot date
+  confirmed for Jan 16 or 17, 2027* (Richard's email chain with the theater, Dec 13,
+  2026; JD signed off on whichever date the theater prefers). JD's childhood theater.
+  Previously logged as "unresponsive after 3+ follow-ups" (Sept 2026) — that's now
+  stale; Richard re-established contact at some point between then and December.
+  Leads: Richard + Tyrone.
 
 ### West — California
 - **Gardena Cinema — Judy Kim** (Gardena, CA). *To contact — Sophia.* Last family-owned
@@ -65,6 +71,8 @@ subjects. Verify current details in the spreadsheet.
 - **NextAct Cinema** (Pikesville, MD) — Robert Wright; first African-American-owned dine-in
   theater in Maryland.
 - **Horizon Cinemas** (Aberdeen / Fallston / Marley Station, MD) — small local chain.
+  The Marley Station location is now an active Phase 1 shoot — see the Maryland
+  section above, not just a database entry.
 - **Greenbelt Theatre** (Greenbelt, MD) — historic nonprofit.
 - **The Showroom Cinema** (Asbury Park, NJ); **Princeton Garden Theatre** (Princeton, NJ);
   **Basie Center Cinemas** (Red Bank, NJ); **The Claridge** (Montclair, NJ) — NJ arthouses,

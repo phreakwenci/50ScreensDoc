@@ -65,11 +65,13 @@ Heart Productions' newsletter for opportunities specifically — see `discovery-
 The source of truth is the **Master Grant & Submission Tracker Google Sheet** (ID/URL in
 `sources.md`), not a file in this repo. Read/write it via the Google Sheets MCP (load the
 google-workspace skill's `sheets.md` first). It has a `Pipeline` tab (one row per
-opportunity, 8-value status dropdown) and a formula-driven `Summary` tab. When updating
+opportunity, 9-value status dropdown) and a formula-driven `Summary` tab. When updating
 status, use the honesty ladder **Secured / Applied / Planned** plus **To Screen / Skip /
-Missed / Not Eligible / Needs Review** (see playbook and `sources.md`) and confirm the
-change with the user before writing. After adding or screening a new opportunity (e.g.
-from `discovery-sources.md`), offer to add it as a new row here.
+Missed / Not Eligible / Needs Review / Rejected** (see playbook and `sources.md`) and
+confirm the change with the user before writing. A real decline (funder reviewed and
+said no) is **Rejected**, not "Missed" (deadline passed, never pursued) — added
+2026-12-24 after the Sundance rejection exposed the gap. After adding or screening a new
+opportunity (e.g. from `discovery-sources.md`), offer to add it as a new row here.
 
 ### 4. Prepare & assist submission ("fill, then you submit")
 Submission requires a browser or OS automation tool that is **only present when this

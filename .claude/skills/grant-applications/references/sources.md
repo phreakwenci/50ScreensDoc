@@ -57,10 +57,12 @@ grant/lab/crowdfunding status.
 - **Pipeline tab:** every funder/lab/crowdfunding opportunity surfaced for the project,
   one row each. Columns: Funder/Program, Type, Amount, Amount Notes, Status, Deadline,
   Date Submitted, Notification Expected, Owner, Eligibility/Fit Notes, Confirmation/
-  Evidence, Last Verified, Source, Notes. Status uses an 8-value dropdown with
+  Evidence, Last Verified, Source, Notes. Status uses a 9-value dropdown with
   conditional-format color-coding: **Secured · Applied · Planned · To Screen · Skip ·
-  Missed · Not Eligible · Needs Review** (the last for live conflicts — SFFilm, NEH Media
-  Projects, Doc Society, Who Let The Docs Out — that need a human answer, not a guess).
+  Missed · Not Eligible · Needs Review · Rejected** (Needs Review is for live conflicts —
+  SFFilm, NEH Media Projects, Doc Society, Who Let The Docs Out — that need a human
+  answer, not a guess; Rejected is a real decline after submission, e.g. Sundance,
+  2026-12-18 — don't leave a declined grant sitting as "Applied").
 - **Summary tab:** status counts and dollar totals, all formulas (`COUNTIF`/`SUMIF`) over
   the Pipeline tab, plus budget context (secured $ as % of the $614,451 total).
 - Read with Google Sheets MCP `get_values`; write status/date changes with

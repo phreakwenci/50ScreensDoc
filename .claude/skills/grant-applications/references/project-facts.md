@@ -301,3 +301,24 @@ theme material), Meeting Notes DB, Production Tasks DB. See `sources.md` for IDs
       Grant & Submission Tracker.
     Neither expansion has been folded into the "Topic summary," "Structure," or team
     sections above yet — treat those as describing the pre-Aug-15 scope until updated.
+14. **Resync as of 2026-12-24 (six-week gap, Nov 12 → Dec 24):**
+    - **Sundance Institute Documentary Fund: rejected.** Confirmed by email from
+      dfp@sundance.org, Dec 18, 2026 — standard-form decline, no feedback given. Status
+      corrected in the Master Tracker from Applied to the new **Rejected** status (added
+      to the taxonomy this same day — the tracker previously had no way to record a
+      real decline, only "Missed," which means something different). Don't cite Sundance
+      as pending in any future application.
+    - **Horizon Cinemas / Marley Station (MD) is active again**, contradicting the Sept
+      2026 "unresponsive after 3+ follow-ups" note — Richard re-established contact at
+      some point and a Phase 1 proof-of-concept shoot is now locked for Jan 16 or 17,
+      2027 (email thread, Dec 13, 2026). See `theater-roster.md`.
+    - **Not found in Gmail, status unknown — don't assume these resolved:** the Delaware
+      LLC's completion, the BluVine-vs-First-Entertainment bank decision, Tyrone's day
+      rate/kit fee and account-code move, and whether the From the Heart Productions
+      fiscal-sponsorship contract was ever requested or signed. These were all Nov 12
+      action items. The team coordinates a lot by text thread (per Richard's own Nov 12
+      line, "I'll send my update notes in the text thread"), which this skill can't read
+      — absence of an email isn't absence of progress. Ask directly rather than assuming
+      either way.
+    - **Doc Society outcome still unknown** — last known state (Needs Review, "Drafting"
+      as of the Aug 31 edit round) wasn't updated by anything found in this resync.
